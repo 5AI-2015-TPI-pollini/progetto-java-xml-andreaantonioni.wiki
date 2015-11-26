@@ -11,4 +11,6 @@ Attraverso una richiesta HTTP si richiede la previsione del meteo odierna di una
 Tutti i documenti XML ricevuti come risposta alle richieste HTTP vengono analizzati utilizzando XPath, in modo da estrapolare e memorizzare internamente solo le informazioni all'interno dei tag che interessano a WeatherFX.
 
 ##Graphics
-La grafica di WeatherFX è stata sviluppata utilizzando JavaFX. La GUI appare come la riproduzione di una applicazione per smartphone che internamente
+La grafica di WeatherFX è stata sviluppata utilizzando JavaFX. La GUI appare come la riproduzione di una applicazione per smartphone. Per ottenere questo effetto è stato utilizzata un unico Stage all'interno del quale vengono continuamente cambiate le Scene in base alla schermata che si vuole visualizzare.
+Le schermate presenti sono:
+* 
