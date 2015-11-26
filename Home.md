@@ -13,4 +13,6 @@ Tutti i documenti XML ricevuti come risposta alle richieste HTTP vengono analizz
 ##Graphics
 La grafica di WeatherFX è stata sviluppata utilizzando JavaFX. La GUI appare come la riproduzione di una applicazione per smartphone. Per ottenere questo effetto è stato utilizzata un unico Stage all'interno del quale vengono continuamente cambiate le Scene in base alla schermata che si vuole visualizzare.
 <br/>Le schermate presenti sono:
-* 
+* Home - è presente una ListView all'interno della quale ogni item è rappresentato dal nome della città e dall'icona della previsione meteo. Per aggiungere o modificare il programma è presente un pulsante che da accesso alla schermata delle impostazioni
+* Settings - 
+* Proxy - permette di inserire le specifiche di un server proxy compreso di autenticazione
