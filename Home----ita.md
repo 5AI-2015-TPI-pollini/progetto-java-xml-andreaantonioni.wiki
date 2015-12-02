@@ -1,5 +1,12 @@
 WeatherFX è un programma sviluppato in Java che consente di poter tenere traccia delle previsioni meteo del giorno corrente di tutte le città del mondo.
 
+###Diagramma dei casi d'uso
+![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/blob/master/UML/UseCaseDiagram.jpg)
+###Diagramma delle classi
+![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/blob/master/UML/ClassDiagram.jpg)
+
+***
+
 ## Google Maps Geocoding
 WeatherFX richiede all'utente un indirizzo, CAP o città di cui si vole tenere traccia delle previsioni meteo. Successivamente viene utilizzato il servizio di Geocoding offerto da Google Maps attraverso una richiesta HTTP. I dati ricevuti sotto forma di file XML vengono analizzati per estrapolare i dati necessari.
 
