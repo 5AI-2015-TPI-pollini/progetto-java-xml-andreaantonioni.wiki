@@ -1,4 +1,9 @@
 WeatherFX is program developed using Java which allows to see the today weather forecasts for every city in the world.
+###Class diagram
+![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/blob/master/UML/ClassDiagram.jpg)
+###Use case diagram
+![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/blob/master/UML/UseCaseDiagram.jpg)
+***
 
 ## Google Maps Geocoding
 WeatherFX asks to the user an address, a ZIP code or the name of the city he wants to see weather forecast. Then the program use the geocoding service offered by Google Maps using an http request. The data received in the form of XML files are used to extrapolate the necessary data.
@@ -19,8 +24,3 @@ The screens are:
 * Home - is a custom ListView. Each item is represented by a the city name, the icon of the weather forecast and the temperature (°C). There is only a button which allows to have accede to settings screen. 
 * Settings - through a ListView that reflects the city on the home screen, you can add or remove a city. There's also a button that allows you to access to the screen Proxy.
 * Proxy - allows you to insert the specifics of a proxy server including authentication
-
-###Class diagram
-![](![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/blob/master/UML/ClassDiagram.jpg))
-###Use case diagram
-![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/blob/master/UML/UseCaseDiagram.jpg)
