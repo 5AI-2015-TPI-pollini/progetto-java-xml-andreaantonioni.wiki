@@ -1,8 +1,8 @@
 WeatherFX is program developed using Java which allows to see the today weather forecasts for every city in the world.
 
-![](http://www.github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/UML/UseCaseDiagram.jpg)
+![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/UML/UseCaseDiagram.jpg)
 
-![](http://www.github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/UML/ClassDiagram.jpg)
+![](https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-andreaantonioni/UML/ClassDiagram.jpg)
 
 
 ## Google Maps Geocoding
