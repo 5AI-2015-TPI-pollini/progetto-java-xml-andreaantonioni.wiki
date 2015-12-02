@@ -1,0 +1,21 @@
+WeatherFX is program developed using Java which allows to see the today weather forecasts for every city in the world.
+
+## Google Maps Geocoding
+WeatherFX asks to the user an address, a CAP or the name of the city he wants to see weather forecast. Then the program use the geocoding service offered by Google Maps using an http request. The data received in the form of XML files are used to extrapolate the necessary data.
+
+##Wunderground
+Through an http request it requires the today weather of a given city to Wunderground indicating latitude and longitude. The answer in the form of XML file is parsed, then the description of the weather and a link to the icon representing the forecast are saved.
+
+##XPath
+All XML documents received in response to HTTP requests are analyzed using XPath to extract and store only informations that interests WeatherFX.
+
+##Configuration
+Every time WeatherFX is opened, it checks if there's the "config.xml" file which contains a list of cities to track weather forecasts. When you close the program, it upgrades the configuration file.
+
+##Graphic
+The graphics of Weather FX was developed using JavaFX. The home screen looks like using a smartphone application.
+
+The screens are:
+* Home - is a custom ListView. Each item is represented by a the city name, the icon of the weather forecast and the temperature (°C). There is only a button which allows to have accede to settings screen. 
+* Settings - through a ListView that reflects the city on the home screen, you can add or remove a city. There's also a button that allows you to access to the screen Proxy.
+* Proxy - allows you to insert the specifics of a proxy server including authentication
