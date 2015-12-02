@@ -1,5 +1,5 @@
 WeatherFX is program developed using Java which allows to see the today weather forecasts for every city in the world.
-
+![](UML/ClassDiagram.jpg)
 ## Google Maps Geocoding
 WeatherFX asks to the user an address, a ZIP code or the name of the city he wants to see weather forecast. Then the program use the geocoding service offered by Google Maps using an http request. The data received in the form of XML files are used to extrapolate the necessary data.
 
