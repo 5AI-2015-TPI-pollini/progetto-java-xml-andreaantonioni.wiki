@@ -21,6 +21,6 @@ Every time WeatherFX is opened, it checks if there's the "config.xml" file which
 The graphics of Weather FX was developed using JavaFX. The home screen looks like using a smartphone application.
 
 The screens are:
-* Home - is a custom ListView. Each item is represented by a the city name, the icon of the weather forecast and the temperature (°C). There is only a button which allows to have accede to settings screen. 
-* Settings - through a ListView that reflects the city on the home screen, you can add or remove a city. There's also a button that allows you to access to the screen Proxy.
-* Proxy - allows you to insert the specifics of a proxy server including authentication
+* **Home** - is a custom ListView. Each item is represented by a the city name, the icon of the weather forecast and the temperature (°C). There is only a button which allows to have accede to settings screen. 
+* **Settings** - through a ListView that reflects the city on the home screen, you can add or remove a city. There's also a button that allows you to access to the screen Proxy.
+* **Proxy** - allows you to insert the specifics of a proxy server including authentication
