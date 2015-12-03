@@ -17,9 +17,10 @@ All XML documents received in response to HTTP requests are analyzed using XPath
 
 ##Configuration
 Every time WeatherFX is opened, it checks if there's the "config.xml" file which contains a list of cities to track weather forecasts. When you close the program, it upgrades the configuration file.
+<br/>If you have stored the configuration file but when you run WeatherFX it doesn't show you your favorite cities, that means your internet connection doesn't work or maybe you have to set proxy settings.
 
-##Graphic
-The graphics of Weather FX was developed using JavaFX. The home screen looks like using a smartphone application.
+##Graphics
+The graphics of Weather FX was developed using JavaFX 8 with the support of SceneBuilder. WeatherFX looks like using a smartphone application.
 
 The screens are:
 * **Home** - is a custom ListView. Each item is represented by a the city name, the icon of the weather forecast and the temperature (°C). There is only a button which allows to have accede to settings screen. 
