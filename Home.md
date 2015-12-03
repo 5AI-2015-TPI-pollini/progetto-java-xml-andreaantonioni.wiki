@@ -13,6 +13,7 @@ Through an http request it requires the today weather of a given city to Wunderg
 
 ##XPath
 All XML documents received in response to HTTP requests are analyzed using XPath to extract and store only informations that interests WeatherFX.
+More information on [www.w3schools.com](http://www.w3schools.com/xsl/xpath_intro.asp)
 
 ##Configuration
 Every time WeatherFX is opened, it checks if there's the "config.xml" file which contains a list of cities to track weather forecasts. When you close the program, it upgrades the configuration file.
